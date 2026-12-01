@@ -1,0 +1,3 @@
+dbt-databricks
+sqlfluff
+sqlfluff-templater-dbt
