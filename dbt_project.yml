@@ -31,10 +31,9 @@ clean-targets:         # directories to be removed by `dbt clean`
 # files using the `{{ config(...) }}` macro.
 models:
   northvale:
-    # Config indicated by + and applies to all files under models/example/
-    staging:
+    10_staging:
       +materialized: view
-    intermediate:
+    20_intermediate:
       +materialized: view
-    marts:
+    30_marts:
       +materialized: table
