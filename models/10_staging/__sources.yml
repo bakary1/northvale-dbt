@@ -2,11 +2,16 @@ version: 2
 
 sources:
   - name: northvale
+    description: Raw data from the Northvale business systems. Contains core transactional data for customers, orders, and payments.
     database: test_analytics
     schema: northvale_raw
 
     tables:
       - name: raw_customers
+        description: Customer master data including contact information, account status, and customer attributes.
       - name: raw_orders
+        description: Order header information with order dates, customer references, and order-level attributes.
       - name: raw_order_items
+        description: Line-item details for each order, including products, quantities, and unit pricing.
       - name: raw_payments
+        description: Payment transaction records including payment method, amount, date, and transaction status.
