@@ -40,3 +40,7 @@ models:
     30_marts:
       +materialized: table
       +schema: 30_marts
+
+seeds:
+  northvale:
+    +schema: 10_staging
