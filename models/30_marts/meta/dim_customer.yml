@@ -1,0 +1,24 @@
+version: 2
+
+models:
+  - name: dim_customer
+    columns:
+      - name: customer_id
+        description: Business key identifying the customer in the Northvale source system.
+        data_tests:
+          - unique
+          - not_null
+      - name: first_name
+        description: Customer's first name.
+      - name: last_name
+        description: Customer's last name, with surrounding whitespace trimmed.
+      - name: email
+        description: Customer's email address, lowercased and trimmed.
+      - name: signup_date
+        description: Date the customer signed up.
+      - name: province_code
+        description: Two-letter code for the customer's province, uppercased.
+      - name: province_name
+        description: Full name of the customer's province, looked up from the provinces seed.
+      - name: region
+        description: Region the customer's province belongs to, looked up from the provinces seed.
