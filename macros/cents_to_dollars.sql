@@ -6,6 +6,6 @@ Example:
 {{ cents_to_dollars('price_cents', decimals=4) }} -> converts to dollars with 4 decimals
 #}
 
-{% macro cents_to_dollars(column_name, decimals=2) %}
+{% macro cents_to_dollars(column_name, decimal=2) %}
     cast({{ column_name }} / 100.0 as decimal(16, {{decimal}}))
 {% endmacro %}
